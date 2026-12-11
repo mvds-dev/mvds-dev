@@ -36,7 +36,7 @@ I'm a passionate software developer, always curious to learn and create!
 ---
 
 ### 📊 GitHub Stats \
-![GitHub Stats Card](https://ghstats.dev/api/card?username=mvds-dev)
+![](https://ghstats.dev/api/langs?username=mvds-dev&theme=tokyonight&hide_border=true&hide_title=true)
 
 ---
 
